@@ -1,0 +1,17 @@
+section {
+    background-color: rgb(4, 163, 163);
+    width: 400px;
+    height: 400px;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 1px solid blue;
+    border-radius: 10px;
+}
+
+h1 {
+    color: rgb(238, 43, 43);
+    margin: 0 auto;
+    font-size: 40px;
+}
